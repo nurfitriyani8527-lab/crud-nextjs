@@ -177,7 +177,8 @@ export default function Home() {
                             <tr>
                                 <th className="border p-3">NIM</th>
                                 <th className="border p-3">Nama</th>
-                                <th className="border p-3">Program Studi</th>
+                                <th className="border p-3">Kelas</th>
+                                <th className="border p-3">Semester</th>
                                 <th className="border p-3">Aksi</th>
                             </tr>
                         </thead>
@@ -185,6 +186,10 @@ export default function Home() {
                         <tbody>
                             {mahasiswa.map((item) => (
                                 <tr key={item.nim}>
+
+                                    <td className="border p-3">
+                                        {item.nim}
+                                    </td>
 
                                     <td className="border p-3">
                                         {item.nama}
